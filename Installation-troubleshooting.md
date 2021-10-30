@@ -17,7 +17,7 @@
 `. "$HOME/.ghcup/env"`
 `echo '. $HOME/.ghcup/env' >> "$HOME/.bashrc"`
   * if you're using zsh: 
-`. "$HOME/.ghcup/env"
-echo '. $HOME/.ghcup/env' >> "$HOME/.zshrc"`
+`. "$HOME/.ghcup/env"`
+`echo '. $HOME/.ghcup/env' >> "$HOME/.zshrc"`
 * If you use an M1 mac, using stack instead of cabal might work
 
