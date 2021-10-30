@@ -4,7 +4,7 @@
 ## Day 1: Installation & Basic syntax (Sat 11-2) 10.30
 
 
-1. **What is live coding? 
+1. **What is live coding?**
     
     - What is live coding
     - Philosophy
