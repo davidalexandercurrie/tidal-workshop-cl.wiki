@@ -2,6 +2,8 @@
 
 ## TidalCyles
 
+[Documentation & Installation](https://tidalcycles.org/docs/)
+
 [code of conduct](https://club.tidalcycles.org/t/code-of-conduct/39)
 
 [Manifesto](https://toplap.org/wiki/ManifestoDraft)
