@@ -24,7 +24,6 @@
         - it's a wrapper of Haskell
         - Supercollider
     - Let’s install TidalCycles!
-        - (github) Config file for Supercollider
 
 3. **Lunch break & installation 1-on-1 help**
 
