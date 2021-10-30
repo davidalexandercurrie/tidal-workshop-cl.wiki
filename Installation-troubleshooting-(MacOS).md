@@ -1,3 +1,6 @@
+
+[Official installation troubleshooting docs](http://tidalcycles.org/docs/troubleshoot/troubleshoot_macos)
+
 * Is git installed?
   * check with `git --version`
   * https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
