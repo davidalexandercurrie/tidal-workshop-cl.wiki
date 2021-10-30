@@ -1,7 +1,7 @@
 [Link to google slides](https://docs.google.com/presentation/d/1ZiKrxLpmuZ-MJohjGdOF2KA3jUjcVqbfytOf3W4-ABE/edit?usp=sharing)
 
 
-## Day 1: Installation & Basic syntax (Sat 11-2) 10.30
+## Day 1: Installation & Basic syntax
 
 
 1. **What is live coding?**
