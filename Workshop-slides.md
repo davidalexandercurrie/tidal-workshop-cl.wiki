@@ -8,14 +8,10 @@
     
     - What is live coding
     - Philosophy
-        - Supporting failure
-        - supporting non-programmers or non-musician, embracing everyone
-        - algorave philosophy
     - Notable artists
     - Examples
         - Performances & Languages
-    - Community
-        - (toplap, algorave, livecode nyc, ...)
+    - Communities
     - History of live coding
 
 2. **TidalCycles Installation**
