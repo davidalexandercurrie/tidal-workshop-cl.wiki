@@ -1,4 +1,4 @@
-[Link to slides: day 1](https://docs.google.com/presentation/d/1ZiKrxLpmuZ-MJohjGdOF2KA3jUjcVqbfytOf3W4-ABE/edit?usp=sharing)
+[Link to slides: Day 1](https://docs.google.com/presentation/d/1ZiKrxLpmuZ-MJohjGdOF2KA3jUjcVqbfytOf3W4-ABE/edit?usp=sharing)
 
 
 ## Day 1: Installation & Basic syntax
