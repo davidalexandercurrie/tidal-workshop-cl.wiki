@@ -1,4 +1,5 @@
 * Is git installed?
+  * https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 * Is xcode-cli installed?
 * Is Haskell installed (with ghcup)?
 * Is SuperCollider installed?
