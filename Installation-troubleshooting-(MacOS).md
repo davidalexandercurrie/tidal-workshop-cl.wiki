@@ -20,5 +20,6 @@
   * if you're using zsh: 
 `. "$HOME/.ghcup/env"`
 `echo '. $HOME/.ghcup/env' >> "$HOME/.zshrc"`
-* If you use an M1 mac, using stack instead of cabal might work
+* If you use an M1 mac, using stack instead of cabal might work (you might not need it)
+  * http://tidalcycles.org/docs/troubleshoot/troubleshoot_macos#installing-via-stack-rather-than-cabal
 
