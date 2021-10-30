@@ -8,6 +8,14 @@
 
 [Manifesto](https://toplap.org/wiki/ManifestoDraft)
 
+## Learning TidalCycles Resources
+
+[Tidal Club Course](https://tidalcycles.org/docs/patternlib/tutorials/online_course)
+
+[Tutorial](https://tidalcycles.org/docs/patternlib/tutorials/workshop)
+
+[Artist DIY: Digital Selves](https://www.youtube.com/watch?v=t2KeNblKSFM)
+
 ## Talks & readings
 
 [Feminist Algorave : Joanne Armitage, Coral Manton](https://www.youtube.com/watch?v=uXzBbYoRVVg)
@@ -24,7 +32,15 @@
 
 [Algobabez - Gray Area, San Francisco, March 22nd 2019](https://www.youtube.com/watch?v=2GTN8ELL75g)
 
+[Alexandra Cárdenas Livecoding 2020](https://www.youtube.com/watch?v=Hktofe1VUs4)
+
+[Lil Data & Rumblesan - TidalCycles Live Coding at London Algorave for TOPLAP15 - 15 Feb 2019](https://www.youtube.com/watch?v=Db0QJo1eaoI)
+
+[Charli XCX – Vroom Vroom (Lil Data TidalCycles live coding edit)](https://www.youtube.com/watch?v=sNj-I2pZwX8)
+
 [hellocatfood x yaxu, a.k.a. helloyaxfood, a.k.a. catfoodmclean](https://www.youtube.com/watch?v=Vomnc9R-7mw&t=1044s)
+
+[CNDSD & Iván Abreu - MUTEK MX 2017 - Live Cinema Coding](https://www.youtube.com/watch?v=U2yptA240fQ)
 
 [Mike Hodnick - Live Stream: TidalCycles Livecoding Improv](https://www.youtube.com/watch?v=v6lXt47ipks)
 
@@ -46,4 +62,5 @@
 
 ### Visuals
 
-(Hydra)[https://hydra.ojack.xyz/?sketch_id=rangga_2]
+[Hydra](https://hydra.ojack.xyz/?sketch_id=rangga_2)
+[Processing](https://processing.org/)
