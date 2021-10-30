@@ -1,5 +1,11 @@
 # Resources
 
+## TidalCyles
+
+[code of conduct](https://club.tidalcycles.org/t/code-of-conduct/39)
+
+[Manifesto](https://toplap.org/wiki/ManifestoDraft)
+
 ## Talks & readings
 
 [Feminist Algorave : Joanne Armitage, Coral Manton](https://www.youtube.com/watch?v=uXzBbYoRVVg)
