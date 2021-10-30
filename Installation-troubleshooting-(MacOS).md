@@ -1,4 +1,5 @@
 * Is git installed?
+  * check with `git --version`
   * https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 * Is xcode-cli installed?
   * check with `xcode-select -p`
