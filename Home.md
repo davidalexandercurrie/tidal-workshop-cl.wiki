@@ -22,7 +22,13 @@
 
 ## Performances & Music
 
+[Algobabez - Gray Area, San Francisco, March 22nd 2019](https://www.youtube.com/watch?v=2GTN8ELL75g)
+
 [hellocatfood x yaxu, a.k.a. helloyaxfood, a.k.a. catfoodmclean](https://www.youtube.com/watch?v=Vomnc9R-7mw&t=1044s)
+
+[Mike Hodnick - Live Stream: TidalCycles Livecoding Improv](https://www.youtube.com/watch?v=v6lXt47ipks)
+
+[Tidal Toads](https://cdn.discordapp.com/attachments/788127324301819934/790598319629533204/Screen_Shot_2020-12-21_at_10.15.08_AM.png)
 
 ## Languages
 
