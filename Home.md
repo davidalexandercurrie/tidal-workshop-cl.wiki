@@ -20,15 +20,15 @@
 
 ### Audio
 
-(TidalCyles)[https://tidalcycles.org/]
+[TidalCyles](https://tidalcycles.org/)
 
-(Orca)[https://hundredrabbits.itch.io/orca]
+[Orca](https://hundredrabbits.itch.io/orca)
 
-(Sonic Pi)[https://sonic-pi.net/]
+[Sonic Pi](https://sonic-pi.net/)
 
-(Gibber)[https://gibber.cc/]
+[Gibber](https://gibber.cc/)
 
-(ChucK)[https://chuck.cs.princeton.edu/]
+[ChucK](https://chuck.cs.princeton.edu/)
 
 ### Visuals
 
