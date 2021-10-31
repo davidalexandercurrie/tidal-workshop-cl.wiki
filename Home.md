@@ -8,6 +8,10 @@
 
 [Manifesto](https://toplap.org/wiki/ManifestoDraft)
 
+## Helpful Docs
+
+[All the functions!](https://userbase.tidalcycles.org/All_the_functions)
+
 ## Learning TidalCycles Resources
 
 [Tidal Club Course](https://tidalcycles.org/docs/patternlib/tutorials/online_course)
